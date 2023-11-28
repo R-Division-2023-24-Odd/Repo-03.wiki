@@ -25,6 +25,7 @@
 ![WhatsApp Image 2023-11-28 at 20 24 37_b0cb03f0](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/8720d333-3313-4001-acdb-19abc6039be0)
 
 # circuit diagram
+
 ## bluetooth and ultrasonic
 ![WhatsApp Image 2023-11-28 at 21 42 37_a98565bf](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/fd1f00ce-fedf-4e32-b7c6-e6c7ae0aa304)
 ## bluetooth
