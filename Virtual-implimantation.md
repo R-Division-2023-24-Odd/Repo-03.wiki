@@ -62,5 +62,12 @@
 
 
 # flow chart
+## Cleaning unit flow chart
+![WhatsApp Image 2023-11-28 at 22 06 09_ddbe8e2c](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/d377ce13-aebb-44ab-a1b9-2626de2d0f9b)
+## Storage unit flow chart
+![WhatsApp Image 2023-11-28 at 22 06 08_f2b370c2](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/1a3116f8-7602-45ac-913e-dd7aee1e8149)
+## Indication unit flow chart
+![WhatsApp Image 2023-11-28 at 22 06 09_fdecd848](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/71d0b783-6bab-4844-85a4-6d3f055a7ece)
+
 # bills of material(BOM)
 # mechanisms and resources
