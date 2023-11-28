@@ -1,4 +1,25 @@
 
+# 2D diagrams
+## chassis
+![WhatsApp Image 2023-11-28 at 21 27 46_bd73172d](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/cf2d82af-b7bc-4d03-9a64-7f8c47cbaa8e)
+## oscillators
+![WhatsApp Image 2023-11-28 at 21 27 44_11917c62](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/8b8ae39a-031b-4d14-b68c-51d32c5d37fa)
+![WhatsApp Image 2023-11-28 at 21 27 46_d6c6b4ee](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/a15816ac-2654-4917-a308-4da2739f8052)
+## storage system
+![WhatsApp Image 2023-11-28 at 21 27 46_8befbdea](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/fe8f1ccf-ca9c-496b-a0c9-bead800d9522)
+## mechanism supporter
+![WhatsApp Image 2023-11-28 at 21 27 45_8d9afc2f](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/cdfbc0cc-1abe-486c-abb5-b76f85ce743e)
+## L clamp
+![WhatsApp Image 2023-11-28 at 21 27 45_8806d056](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/8deb3ccf-2af8-49af-a669-b497283433ac)
+## Wheel
+![WhatsApp Image 2023-11-28 at 21 27 45_3e28d013](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/bcd76cb2-2b3d-4d8f-b716-58d6da4e1bff)
+## Disc
+![WhatsApp Image 2023-11-28 at 21 27 44_ef7a392e](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/fe7cc56c-2084-45ac-9009-ef95336f7edb)
+## Pipe
+![WhatsApp Image 2023-11-28 at 21 27 43_55f84a58](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/7e670335-3442-45b7-864a-bcfd79f4990b)
+## Brush
+![WhatsApp Image 2023-11-28 at 21 27 43_2c813938](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/4b8d528b-9846-45aa-8481-f9d14e5a373a)
+
 
 # 3D modelling
 ##  oscillator
