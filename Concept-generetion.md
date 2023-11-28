@@ -4,6 +4,10 @@
 # function tree
 ![WhatsApp Image 2023-11-28 at 20 18 57_ca0d561e](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/5044ac84-960d-4fe5-9798-d1b3c4d77c4f)
 
+# Subsystem identified
+![WhatsApp Image 2023-11-28 at 20 18 58_0fa3668a](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/77d29302-81bc-4465-a6ce-48011395a50f)
+
+
 # morphological chart
 ![WhatsApp Image 2023-11-28 at 20 19 58_ec4963cf](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/7ca5fb96-f599-4d41-8093-b8cfd309dc15)
 ![WhatsApp Image 2023-11-28 at 20 19 59_c8ff602c](https://github.com/R-Division-2023-24-Odd/Repo-03/assets/149100561/501c5c2f-27b7-4f04-b283-59d73870187e)
