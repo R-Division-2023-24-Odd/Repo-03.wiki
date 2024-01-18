@@ -1,0 +1,1 @@
+# Embodied energy of a module
